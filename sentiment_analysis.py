@@ -102,3 +102,13 @@ print(new_text[0])
 
 print("Predicted Sentiment:")
 print(prediction[0])
+
+# 10. Take input from user
+
+user_text = input("\nEnter a sentence: ")
+
+user_text_tfidf = vectorizer.transform([user_text])
+
+user_prediction = model.predict(user_text_tfidf)
+
+print("Predicted Sentiment:", user_prediction[0])
